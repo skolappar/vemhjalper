@@ -7,7 +7,7 @@ let fel = 0, n = 0;
 const ok = (c, m) => { n++; if (!c) { fel++; console.log("FEL:", m); } };
 
 const FUNKTIONER = ["brandkar", "ambulans", "polis", "bibliotek", "sopbil", "skola", "vardcentral"];
-const SCENER = ["eld", "sjuk", "bocker", "sopor", "lasa", "stold", "katt", "sar", "vilse", "tand",
+const SCENER = ["eld", "sjuk", "bocker", "sopor", "lasa", "stold", "katt", "sar", "vilse", "feber",
                 "diket", "rok", "fort", "dinosaurie", "glas"];
 
 ok(D.UPPGIFTER.length === 15, "15 uppgifter, fick " + D.UPPGIFTER.length);

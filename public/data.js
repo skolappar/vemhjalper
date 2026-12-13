@@ -20,7 +20,7 @@ window.VEM = {
       fraga: "Det brinner i ett hus. Vem hjälper?",
       forklaring: "Brandkåren släcker elden." },
     { niva: 1, scen: "sjuk", ratt: "ambulans", alt: ["ambulans", "sopbil"],
-      fraga: "Ett barn har blivit sjuk. Vem hjälper?",
+      fraga: "Ett barn har blivit svårt sjukt. Vem hjälper?",
       forklaring: "Ambulansen kör det sjuka barnet till sjukhuset." },
     { niva: 1, scen: "bocker", ratt: "bibliotek", alt: ["bibliotek", "brandkar"],
       fraga: "Du vill låna en bok. Vem hjälper?",
@@ -45,9 +45,9 @@ window.VEM = {
     { niva: 2, scen: "vilse", ratt: "polis", alt: ["polis", "brandkar", "skola"],
       fraga: "Ett barn har gått vilse i staden. Vem hjälper?",
       forklaring: "Polisen hjälper barn som har gått vilse att hitta hem." },
-    { niva: 2, scen: "tand", ratt: "vardcentral", alt: ["vardcentral", "sopbil", "ambulans"],
-      fraga: "Du har ont i en tand. Vem hjälper?",
-      forklaring: "På vårdcentralen finns tandläkaren som lagar tänder." },
+    { niva: 2, scen: "feber", ratt: "vardcentral", alt: ["vardcentral", "sopbil", "skola"],
+      fraga: "Du har haft feber i flera dagar. Vem hjälper?",
+      forklaring: "På vårdcentralen träffar du en läkare som undersöker dig." },
 
     /* Nivå 3 – tre bilder, lite svårare situationer */
     { niva: 3, scen: "diket", ratt: "ambulans", alt: ["ambulans", "polis", "brandkar"],

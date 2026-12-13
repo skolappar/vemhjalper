@@ -126,8 +126,13 @@
       <rect x="38" y="88" width="16" height="24" rx="6" fill="${F.blue}"/>
       <circle cx="158" cy="92" r="15" fill="${F.blue}"/><text x="158" y="99" text-anchor="middle" font-size="20" font-weight="700" fill="${F.paper}">?</text>
       <rect x="20" y="112" width="160" height="4" rx="2" fill="${F.grey}"/>`,
-    tand: `<path d="M70 44 q0-18 22-18 q12 0 16 9 q5 9 1 20 l-7 30 q-2 9-9 9 q-7 0-8-9 l-2-15 q-2-9-7 0 l-2 15 q-1 9-8 9 q-7 0-9-9 l-7-30 q-4-11 1-20 q4-9 16-9 q22 0 22 18 z" fill="${F.paper}" stroke="${F.ink}" stroke-width="3"/>
-      <circle cx="150" cy="34" r="12" fill="${F.gold}"/><path d="M150 26 l3 6 6 1 -5 5 1 6 -5-3 -5 3 1-6 -5-5 6-1 z" fill="${F.paper}"/>`,
+    feber: `<circle cx="84" cy="62" r="30" fill="${F.hud}" stroke="${F.ink}" stroke-width="3"/>
+      <path d="M68 56 q5 4 10 0 M90 56 q5 4 10 0" fill="none" stroke="${F.ink}" stroke-width="3" stroke-linecap="round"/>
+      <circle cx="68" cy="70" r="5" fill="${F.red}" opacity="0.45"/><circle cx="100" cy="70" r="5" fill="${F.red}" opacity="0.45"/>
+      <path d="M78 80 q6-4 12 0" fill="none" stroke="${F.ink}" stroke-width="3" stroke-linecap="round"/>
+      <rect x="92" y="74" width="46" height="8" rx="4" fill="${F.paper}" stroke="${F.ink}" stroke-width="2" transform="rotate(-18 92 78)"/>
+      <circle cx="94" cy="78" r="5" fill="${F.red}"/>
+      <rect x="96" y="76" width="22" height="3" fill="${F.red}" transform="rotate(-18 92 78)"/>`,
     diket: `<polygon points="0,110 200,72 200,120 0,120" fill="${F.green}"/>
       <g transform="rotate(-16 100 74)">
         <rect x="56" y="62" width="88" height="26" rx="8" fill="${F.blue}"/>
@@ -225,7 +230,13 @@
       elScen.after(rad);
     }
     rad.innerHTML = "";
-    u.alt.forEach((id) => {
+    // the right one is first in data.js: a new order for each task, kept while the task is shown
+    if (!S.ordning || S.ordning.u !== u) {
+      const ids = u.alt.slice();
+      for (let j = ids.length - 1; j > 0; j--) { const k = Math.floor(Math.random() * (j + 1)); [ids[j], ids[k]] = [ids[k], ids[j]]; }
+      S.ordning = { u, ids };
+    }
+    S.ordning.ids.forEach((id) => {
       const b = document.createElement("button");
       b.className = "val-kort";
       b.dataset.id = id;
